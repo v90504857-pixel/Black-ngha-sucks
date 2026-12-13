@@ -1,0 +1,944 @@
+{
+ "duration": 40.098,
+ "method": "energy-heuristic (18/22 punctuation boundaries anchored to pauses)",
+ "words": [
+  {
+   "w": "He",
+   "sent": 0,
+   "start": 0.15,
+   "end": 0.357,
+   "idx": 0
+  },
+  {
+   "w": "parked",
+   "sent": 0,
+   "start": 0.357,
+   "end": 0.771,
+   "idx": 1
+  },
+  {
+   "w": "a",
+   "sent": 0,
+   "start": 0.771,
+   "end": 0.978,
+   "idx": 2
+  },
+  {
+   "w": "tank",
+   "sent": 0,
+   "start": 0.978,
+   "end": 1.184,
+   "idx": 3
+  },
+  {
+   "w": "in",
+   "sent": 0,
+   "start": 1.184,
+   "end": 1.391,
+   "idx": 4
+  },
+  {
+   "w": "a",
+   "sent": 0,
+   "start": 1.391,
+   "end": 1.598,
+   "idx": 5
+  },
+  {
+   "w": "field,",
+   "sent": 0,
+   "start": 1.598,
+   "end": 1.805,
+   "idx": 6
+  },
+  {
+   "w": "and",
+   "sent": 0,
+   "start": 1.805,
+   "end": 1.996,
+   "idx": 7
+  },
+  {
+   "w": "a",
+   "sent": 0,
+   "start": 1.996,
+   "end": 2.187,
+   "idx": 8
+  },
+  {
+   "w": "soldier",
+   "sent": 0,
+   "start": 2.187,
+   "end": 2.569,
+   "idx": 9
+  },
+  {
+   "w": "picked",
+   "sent": 0,
+   "start": 2.569,
+   "end": 2.95,
+   "idx": 10
+  },
+  {
+   "w": "it",
+   "sent": 0,
+   "start": 2.95,
+   "end": 3.141,
+   "idx": 11
+  },
+  {
+   "w": "up",
+   "sent": 0,
+   "start": 3.141,
+   "end": 3.332,
+   "idx": 12
+  },
+  {
+   "w": "with",
+   "sent": 0,
+   "start": 3.332,
+   "end": 3.523,
+   "idx": 13
+  },
+  {
+   "w": "one",
+   "sent": 0,
+   "start": 3.523,
+   "end": 3.714,
+   "idx": 14
+  },
+  {
+   "w": "hand.",
+   "sent": 0,
+   "start": 3.714,
+   "end": 3.905,
+   "idx": 15
+  },
+  {
+   "w": "You",
+   "sent": 1,
+   "start": 3.905,
+   "end": 4.155,
+   "idx": 16
+  },
+  {
+   "w": "see,",
+   "sent": 1,
+   "start": 4.155,
+   "end": 4.405,
+   "idx": 17
+  },
+  {
+   "w": "the",
+   "sent": 1,
+   "start": 4.405,
+   "end": 4.576,
+   "idx": 18
+  },
+  {
+   "w": "Germans",
+   "sent": 1,
+   "start": 4.576,
+   "end": 4.918,
+   "idx": 19
+  },
+  {
+   "w": "were",
+   "sent": 1,
+   "start": 4.918,
+   "end": 5.089,
+   "idx": 20
+  },
+  {
+   "w": "closing",
+   "sent": 1,
+   "start": 5.089,
+   "end": 5.431,
+   "idx": 21
+  },
+  {
+   "w": "in",
+   "sent": 1,
+   "start": 5.431,
+   "end": 5.602,
+   "idx": 22
+  },
+  {
+   "w": "on",
+   "sent": 1,
+   "start": 5.602,
+   "end": 5.773,
+   "idx": 23
+  },
+  {
+   "w": "a",
+   "sent": 1,
+   "start": 5.773,
+   "end": 5.943,
+   "idx": 24
+  },
+  {
+   "w": "few",
+   "sent": 1,
+   "start": 5.943,
+   "end": 6.114,
+   "idx": 25
+  },
+  {
+   "w": "thousand",
+   "sent": 1,
+   "start": 6.114,
+   "end": 6.456,
+   "idx": 26
+  },
+  {
+   "w": "Americans,",
+   "sent": 1,
+   "start": 6.456,
+   "end": 7.14,
+   "idx": 27
+  },
+  {
+   "w": "so",
+   "sent": 1,
+   "start": 7.14,
+   "end": 7.377,
+   "idx": 28
+  },
+  {
+   "w": "the",
+   "sent": 1,
+   "start": 7.377,
+   "end": 7.613,
+   "idx": 29
+  },
+  {
+   "w": "army",
+   "sent": 1,
+   "start": 7.613,
+   "end": 8.087,
+   "idx": 30
+  },
+  {
+   "w": "sent",
+   "sent": 1,
+   "start": 8.087,
+   "end": 8.323,
+   "idx": 31
+  },
+  {
+   "w": "in",
+   "sent": 1,
+   "start": 8.323,
+   "end": 8.56,
+   "idx": 32
+  },
+  {
+   "w": "a",
+   "sent": 1,
+   "start": 8.56,
+   "end": 8.797,
+   "idx": 33
+  },
+  {
+   "w": "unit",
+   "sent": 1,
+   "start": 8.797,
+   "end": 9.27,
+   "idx": 34
+  },
+  {
+   "w": "of",
+   "sent": 1,
+   "start": 9.27,
+   "end": 9.507,
+   "idx": 35
+  },
+  {
+   "w": "artists.",
+   "sent": 1,
+   "start": 9.507,
+   "end": 9.98,
+   "idx": 36
+  },
+  {
+   "w": "Painters.",
+   "sent": 2,
+   "start": 9.98,
+   "end": 10.46,
+   "idx": 37
+  },
+  {
+   "w": "Sculptors.",
+   "sent": 3,
+   "start": 10.46,
+   "end": 10.645,
+   "idx": 38
+  },
+  {
+   "w": "The",
+   "sent": 4,
+   "start": 10.645,
+   "end": 10.815,
+   "idx": 39
+  },
+  {
+   "w": "general",
+   "sent": 4,
+   "start": 10.815,
+   "end": 11.325,
+   "idx": 40
+  },
+  {
+   "w": "stared",
+   "sent": 4,
+   "start": 11.325,
+   "end": 11.665,
+   "idx": 41
+  },
+  {
+   "w": "at",
+   "sent": 4,
+   "start": 11.665,
+   "end": 11.835,
+   "idx": 42
+  },
+  {
+   "w": "them.",
+   "sent": 4,
+   "start": 11.835,
+   "end": 12.005,
+   "idx": 43
+  },
+  {
+   "w": "\"We're",
+   "sent": 5,
+   "start": 12.005,
+   "end": 12.255,
+   "idx": 44
+  },
+  {
+   "w": "facing",
+   "sent": 5,
+   "start": 12.255,
+   "end": 12.755,
+   "idx": 45
+  },
+  {
+   "w": "the",
+   "sent": 5,
+   "start": 12.755,
+   "end": 13.005,
+   "idx": 46
+  },
+  {
+   "w": "Wehrmacht,",
+   "sent": 5,
+   "start": 13.005,
+   "end": 13.505,
+   "idx": 47
+  },
+  {
+   "w": "and",
+   "sent": 5,
+   "start": 13.505,
+   "end": 13.668,
+   "idx": 48
+  },
+  {
+   "w": "you",
+   "sent": 5,
+   "start": 13.668,
+   "end": 13.83,
+   "idx": 49
+  },
+  {
+   "w": "brought",
+   "sent": 5,
+   "start": 13.83,
+   "end": 13.992,
+   "idx": 50
+  },
+  {
+   "w": "paintbrushes?\"",
+   "sent": 5,
+   "start": 13.992,
+   "end": 14.48,
+   "idx": 51
+  },
+  {
+   "w": "But",
+   "sent": 6,
+   "start": 14.48,
+   "end": 14.671,
+   "idx": 52
+  },
+  {
+   "w": "the",
+   "sent": 6,
+   "start": 14.671,
+   "end": 14.861,
+   "idx": 53
+  },
+  {
+   "w": "artist",
+   "sent": 6,
+   "start": 14.861,
+   "end": 15.243,
+   "idx": 54
+  },
+  {
+   "w": "just",
+   "sent": 6,
+   "start": 15.243,
+   "end": 15.434,
+   "idx": 55
+  },
+  {
+   "w": "pointed",
+   "sent": 6,
+   "start": 15.434,
+   "end": 15.815,
+   "idx": 56
+  },
+  {
+   "w": "at",
+   "sent": 6,
+   "start": 15.815,
+   "end": 16.006,
+   "idx": 57
+  },
+  {
+   "w": "a",
+   "sent": 6,
+   "start": 16.006,
+   "end": 16.196,
+   "idx": 58
+  },
+  {
+   "w": "pile",
+   "sent": 6,
+   "start": 16.196,
+   "end": 16.578,
+   "idx": 59
+  },
+  {
+   "w": "of",
+   "sent": 6,
+   "start": 16.578,
+   "end": 16.769,
+   "idx": 60
+  },
+  {
+   "w": "rubber.",
+   "sent": 6,
+   "start": 16.769,
+   "end": 17.15,
+   "idx": 61
+  },
+  {
+   "w": "By",
+   "sent": 7,
+   "start": 17.15,
+   "end": 17.377,
+   "idx": 62
+  },
+  {
+   "w": "morning,",
+   "sent": 7,
+   "start": 17.377,
+   "end": 17.83,
+   "idx": 63
+  },
+  {
+   "w": "an",
+   "sent": 7,
+   "start": 17.83,
+   "end": 18.029,
+   "idx": 64
+  },
+  {
+   "w": "entire",
+   "sent": 7,
+   "start": 18.029,
+   "end": 18.427,
+   "idx": 65
+  },
+  {
+   "w": "armored",
+   "sent": 7,
+   "start": 18.427,
+   "end": 19.024,
+   "idx": 66
+  },
+  {
+   "w": "division",
+   "sent": 7,
+   "start": 19.024,
+   "end": 19.621,
+   "idx": 67
+  },
+  {
+   "w": "sat",
+   "sent": 7,
+   "start": 19.621,
+   "end": 19.82,
+   "idx": 68
+  },
+  {
+   "w": "in",
+   "sent": 7,
+   "start": 19.82,
+   "end": 20.019,
+   "idx": 69
+  },
+  {
+   "w": "the",
+   "sent": 7,
+   "start": 20.019,
+   "end": 20.218,
+   "idx": 70
+  },
+  {
+   "w": "valley.",
+   "sent": 7,
+   "start": 20.218,
+   "end": 20.616,
+   "idx": 71
+  },
+  {
+   "w": "Tanks,",
+   "sent": 8,
+   "start": 20.616,
+   "end": 20.815,
+   "idx": 72
+  },
+  {
+   "w": "trucks,",
+   "sent": 8,
+   "start": 20.815,
+   "end": 21.032,
+   "idx": 73
+  },
+  {
+   "w": "cannons,",
+   "sent": 8,
+   "start": 21.032,
+   "end": 21.465,
+   "idx": 74
+  },
+  {
+   "w": "all",
+   "sent": 8,
+   "start": 21.465,
+   "end": 21.619,
+   "idx": 75
+  },
+  {
+   "w": "inflated",
+   "sent": 8,
+   "start": 21.619,
+   "end": 22.082,
+   "idx": 76
+  },
+  {
+   "w": "with",
+   "sent": 8,
+   "start": 22.082,
+   "end": 22.236,
+   "idx": 77
+  },
+  {
+   "w": "air",
+   "sent": 8,
+   "start": 22.236,
+   "end": 22.391,
+   "idx": 78
+  },
+  {
+   "w": "pumps.",
+   "sent": 8,
+   "start": 22.391,
+   "end": 22.545,
+   "idx": 79
+  },
+  {
+   "w": "Then",
+   "sent": 9,
+   "start": 22.545,
+   "end": 22.755,
+   "idx": 80
+  },
+  {
+   "w": "sound",
+   "sent": 9,
+   "start": 22.755,
+   "end": 22.965,
+   "idx": 81
+  },
+  {
+   "w": "trucks",
+   "sent": 9,
+   "start": 22.965,
+   "end": 23.176,
+   "idx": 82
+  },
+  {
+   "w": "blasted",
+   "sent": 9,
+   "start": 23.176,
+   "end": 23.596,
+   "idx": 83
+  },
+  {
+   "w": "recorded",
+   "sent": 9,
+   "start": 23.596,
+   "end": 24.226,
+   "idx": 84
+  },
+  {
+   "w": "tank",
+   "sent": 9,
+   "start": 24.226,
+   "end": 24.437,
+   "idx": 85
+  },
+  {
+   "w": "columns",
+   "sent": 9,
+   "start": 24.437,
+   "end": 24.857,
+   "idx": 86
+  },
+  {
+   "w": "across",
+   "sent": 9,
+   "start": 24.857,
+   "end": 25.277,
+   "idx": 87
+  },
+  {
+   "w": "the",
+   "sent": 9,
+   "start": 25.277,
+   "end": 25.488,
+   "idx": 88
+  },
+  {
+   "w": "hills",
+   "sent": 9,
+   "start": 25.488,
+   "end": 25.698,
+   "idx": 89
+  },
+  {
+   "w": "while",
+   "sent": 9,
+   "start": 25.698,
+   "end": 26.118,
+   "idx": 90
+  },
+  {
+   "w": "fake",
+   "sent": 9,
+   "start": 26.118,
+   "end": 26.328,
+   "idx": 91
+  },
+  {
+   "w": "radio",
+   "sent": 9,
+   "start": 26.328,
+   "end": 26.749,
+   "idx": 92
+  },
+  {
+   "w": "chatter",
+   "sent": 9,
+   "start": 26.749,
+   "end": 27.169,
+   "idx": 93
+  },
+  {
+   "w": "filled",
+   "sent": 9,
+   "start": 27.169,
+   "end": 27.589,
+   "idx": 94
+  },
+  {
+   "w": "the",
+   "sent": 9,
+   "start": 27.589,
+   "end": 27.799,
+   "idx": 95
+  },
+  {
+   "w": "airwaves.",
+   "sent": 9,
+   "start": 27.799,
+   "end": 28.43,
+   "idx": 96
+  },
+  {
+   "w": "The",
+   "sent": 10,
+   "start": 28.43,
+   "end": 28.623,
+   "idx": 97
+  },
+  {
+   "w": "Germans",
+   "sent": 10,
+   "start": 28.623,
+   "end": 29.008,
+   "idx": 98
+  },
+  {
+   "w": "moved",
+   "sent": 10,
+   "start": 29.008,
+   "end": 29.393,
+   "idx": 99
+  },
+  {
+   "w": "their",
+   "sent": 10,
+   "start": 29.393,
+   "end": 29.586,
+   "idx": 100
+  },
+  {
+   "w": "forces",
+   "sent": 10,
+   "start": 29.586,
+   "end": 29.972,
+   "idx": 101
+  },
+  {
+   "w": "to",
+   "sent": 10,
+   "start": 29.972,
+   "end": 30.164,
+   "idx": 102
+  },
+  {
+   "w": "meet",
+   "sent": 10,
+   "start": 30.164,
+   "end": 30.357,
+   "idx": 103
+  },
+  {
+   "w": "an",
+   "sent": 10,
+   "start": 30.357,
+   "end": 30.55,
+   "idx": 104
+  },
+  {
+   "w": "army",
+   "sent": 10,
+   "start": 30.55,
+   "end": 30.935,
+   "idx": 105
+  },
+  {
+   "w": "that",
+   "sent": 10,
+   "start": 30.935,
+   "end": 31.128,
+   "idx": 106
+  },
+  {
+   "w": "never",
+   "sent": 10,
+   "start": 31.128,
+   "end": 31.513,
+   "idx": 107
+  },
+  {
+   "w": "existed.",
+   "sent": 10,
+   "start": 31.513,
+   "end": 32.091,
+   "idx": 108
+  },
+  {
+   "w": "The",
+   "sent": 11,
+   "start": 32.091,
+   "end": 32.284,
+   "idx": 109
+  },
+  {
+   "w": "real",
+   "sent": 11,
+   "start": 32.284,
+   "end": 32.477,
+   "idx": 110
+  },
+  {
+   "w": "one",
+   "sent": 11,
+   "start": 32.477,
+   "end": 32.669,
+   "idx": 111
+  },
+  {
+   "w": "slipped",
+   "sent": 11,
+   "start": 32.669,
+   "end": 33.055,
+   "idx": 112
+  },
+  {
+   "w": "away.",
+   "sent": 11,
+   "start": 33.055,
+   "end": 33.44,
+   "idx": 113
+  },
+  {
+   "w": "They",
+   "sent": 12,
+   "start": 33.44,
+   "end": 33.673,
+   "idx": 114
+  },
+  {
+   "w": "pulled",
+   "sent": 12,
+   "start": 33.673,
+   "end": 34.138,
+   "idx": 115
+  },
+  {
+   "w": "this",
+   "sent": 12,
+   "start": 34.138,
+   "end": 34.371,
+   "idx": 116
+  },
+  {
+   "w": "off",
+   "sent": 12,
+   "start": 34.371,
+   "end": 34.604,
+   "idx": 117
+  },
+  {
+   "w": "more",
+   "sent": 12,
+   "start": 34.604,
+   "end": 34.836,
+   "idx": 118
+  },
+  {
+   "w": "than",
+   "sent": 12,
+   "start": 34.836,
+   "end": 35.069,
+   "idx": 119
+  },
+  {
+   "w": "twenty",
+   "sent": 12,
+   "start": 35.069,
+   "end": 35.535,
+   "idx": 120
+  },
+  {
+   "w": "times,",
+   "sent": 12,
+   "start": 35.535,
+   "end": 36.0,
+   "idx": 121
+  },
+  {
+   "w": "and",
+   "sent": 12,
+   "start": 36.0,
+   "end": 36.185,
+   "idx": 122
+  },
+  {
+   "w": "it",
+   "sent": 12,
+   "start": 36.185,
+   "end": 36.37,
+   "idx": 123
+  },
+  {
+   "w": "stayed",
+   "sent": 12,
+   "start": 36.37,
+   "end": 36.556,
+   "idx": 124
+  },
+  {
+   "w": "classified",
+   "sent": 12,
+   "start": 36.556,
+   "end": 37.111,
+   "idx": 125
+  },
+  {
+   "w": "until",
+   "sent": 12,
+   "start": 37.111,
+   "end": 37.482,
+   "idx": 126
+  },
+  {
+   "w": "1996.",
+   "sent": 12,
+   "start": 37.482,
+   "end": 38.408,
+   "idx": 127
+  },
+  {
+   "w": "They",
+   "sent": 13,
+   "start": 38.408,
+   "end": 38.593,
+   "idx": 128
+  },
+  {
+   "w": "called",
+   "sent": 13,
+   "start": 38.593,
+   "end": 38.964,
+   "idx": 129
+  },
+  {
+   "w": "it",
+   "sent": 13,
+   "start": 38.964,
+   "end": 39.149,
+   "idx": 130
+  },
+  {
+   "w": "the",
+   "sent": 13,
+   "start": 39.149,
+   "end": 39.334,
+   "idx": 131
+  },
+  {
+   "w": "Ghost",
+   "sent": 13,
+   "start": 39.334,
+   "end": 39.52,
+   "idx": 132
+  },
+  {
+   "w": "Army.",
+   "sent": 13,
+   "start": 39.52,
+   "end": 39.89,
+   "idx": 133
+  }
+ ]
+}
